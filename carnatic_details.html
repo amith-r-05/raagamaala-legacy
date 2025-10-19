@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carnatic Classical Course - Raaga Maala</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { primary: "#5D3A9B", secondary: "#E04F4F" },
+            borderRadius: {
+              none: "0px",
+              sm: "4px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "20px",
+              "2xl": "24px",
+              "3xl": "32px",
+              full: "9999px",
+              button: "8px",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    />
+    <style>
+      :where([class^="ri-"])::before { content: "\f3c2"; }
+      body { background-color: #F3ECE7; }
+      .course-hero-bg {
+      background-image: url('https://readdy.ai/api/search-image?query=Elegant%20Carnatic%20classical%20music%20hero%20banner%20with%20traditional%20South%20Indian%20instruments%20like%20veena%2C%20mridangam%2C%20and%20tanpura%2C%20ancient%20palm%20leaf%20manuscripts%20with%20musical%20notations%2C%20warm%20golden%20temple%20lighting%2C%20artistic%20composition%20showcasing%20deep%20musical%20heritage%20and%20spiritual%20essence%2C%20sophisticated%20cultural%20background&width=1920&height=600&seq=carnatichero001&orientation=landscape');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      }
+      .course-hero-overlay {
+      background: linear-gradient(135deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.2) 100%);
+      }
+      .card-texture {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.95) 100%);
+      backdrop-filter: blur(10px);
+      }
+      .tab-active {
+      background: #5D3A9B;
+      color: white;
+      }
+      .tab-inactive {
+      background: rgba(255, 255, 255, 0.8);
+      color: #6B7280;
+      }
+      .module-expanded {
+      background: rgba(93, 58, 155, 0.05);
+      }
+    </style>
+  </head>
+  <body class="font-['Inter'] text-gray-800">
+    <nav
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200/50"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center space-x-8">
+            <a
+              href="raagamaala_landing.html#courses"
+              data-readdy="true"
+              class="flex items-center space-x-2 text-gray-700 hover:text-primary transition-colors duration-200"
+            >
+              <div class="w-8 h-8 flex items-center justify-center">
+                <i class="ri-arrow-left-line text-xl"></i>
+              </div>
+              <span>Back to Courses</span>
+            </a>
+            <div class="font-['Pacifico'] text-2xl text-primary">
+              Raaga Maala
+            </div>
+          </div>
+          <div class="flex items-center space-x-4">
+            <button
+              class="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-primary transition-colors duration-200"
+            >
+              <i class="ri-share-line text-xl"></i>
+            </button>
+            <button
+              class="px-6 py-2 bg-primary text-white !rounded-button hover:bg-primary/90 transition-all duration-200 whitespace-nowrap"
+            >
+              Enroll Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="course-hero-bg h-96 flex items-center">
+      <div class="course-hero-overlay absolute inset-0"></div>
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-white">
+          <h1 class="font-['Space_Grotesk'] text-5xl font-bold mb-4">
+            Carnatic Classical
+          </h1>
+          <div class="flex items-center space-x-6 mb-4">
+            <div class="flex items-center space-x-1">
+              <div class="flex space-x-1">
+                <i class="ri-star-fill text-yellow-400"></i>
+                <i class="ri-star-fill text-yellow-400"></i>
+                <i class="ri-star-fill text-yellow-400"></i>
+                <i class="ri-star-fill text-yellow-400"></i>
+                <i class="ri-star-fill text-yellow-400"></i>
+              </div>
+              <span class="text-sm">4.9 (247 reviews)</span>
+            </div>
+            <div class="flex items-center space-x-2">
+              <div class="w-5 h-5 flex items-center justify-center">
+                <i class="ri-user-line"></i>
+              </div>
+              <span class="text-sm">1,234 students enrolled</span>
+            </div>
+          </div>
+          <p class="text-xl text-gray-200 max-w-2xl">
+            Master the ancient art of South Indian classical music with
+            comprehensive training in ragas, compositions, and traditional
+            techniques.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-3 gap-12">
+          <div class="lg:col-span-2">
+            <div class="card-texture p-8 !rounded-xl shadow-lg mb-8">
+              <div class="flex space-x-1 mb-8 bg-gray-100 p-1 !rounded-lg">
+                <button
+                  class="tab-button px-6 py-3 !rounded-md font-medium transition-all duration-200 tab-active"
+                  data-tab="overview"
+                >
+                  Overview
+                </button>
+                <button
+                  class="tab-button px-6 py-3 !rounded-md font-medium transition-all duration-200 tab-inactive"
+                  data-tab="curriculum"
+                >
+                  Curriculum
+                </button>
+                <button
+                  class="tab-button px-6 py-3 !rounded-md font-medium transition-all duration-200 tab-inactive"
+                  data-tab="instructor"
+                >
+                  Instructor
+                </button>
+                <button
+                  class="tab-button px-6 py-3 !rounded-md font-medium transition-all duration-200 tab-inactive"
+                  data-tab="reviews"
+                >
+                  Reviews
+                </button>
+              </div>
+
+              <div id="overview-content" class="tab-content">
+                <h3
+                  class="font-['Space_Grotesk'] text-2xl font-bold text-gray-900 mb-6"
+                >
+                  Course Overview
+                </h3>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                  Embark on a transformative journey through the rich tradition
+                  of Carnatic classical music. This comprehensive course covers
+                  the fundamental principles, advanced techniques, and spiritual
+                  dimensions of South Indian classical music. From basic swaras
+                  to complex ragas and compositions, you'll develop a deep
+                  understanding of this ancient art form.
+                </p>
+                <h4
+                  class="font-['Space_Grotesk'] text-xl font-semibold text-gray-900 mb-4"
+                >
+                  What You'll Learn
+                </h4>
+                <div class="grid md:grid-cols-2 gap-4 mb-8">
+                  <div class="flex items-start space-x-3">
+                    <div
+                      class="w-6 h-6 bg-primary/10 !rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                    >
+                      <i class="ri-check-line text-primary text-sm"></i>
+                    </div>
+                    <span class="text-gray-700"
+                      >Fundamental swaras and their variations</span
+                    >
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div
+                      class="w-6 h-6 bg-primary/10 !rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                    >
+                      <i class="ri-check-line text-primary text-sm"></i>
+                    </div>
+                    <span class="text-gray-700"
+                      >Major and minor ragas with detailed analysis</span
+                    >
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div
+                      class="w-6 h-6 bg-primary/10 !rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                    >
+                      <i class="ri-check-line text-primary text-sm"></i>
+                    </div>
+                    <span class="text-gray-700"
+                      >Traditional compositions and kritis</span
+                    >
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div
+                      class="w-6 h-6 bg-primary/10 !rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                    >
+                      <i class="ri-check-line text-primary text-sm"></i>
+                    </div>
+                    <span class="text-gray-700"
+                      >Improvisation techniques and manodharma</span
+                    >
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div
+                      class="w-6 h-6 bg-primary/10 !rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                    >
+                      <i class="ri-check-line text-primary text-sm"></i>
+                    </div>
+                    <span class="text-gray-700"
+                      >Performance etiquette and stage presence</span
+                    >
+                  </div>
+                  <div class="flex items-start space-x-3">
+                    <div
+                      class="w-6 h-6 bg-primary/10 !rounded-full flex items-center justify-center flex-shrink-0 mt-1"
+                    >
+                      <i class="ri-check-line text-primary text-sm"></i>
+                    </div>
+                    <span class="text-gray-700"
+                      >Historical context and cultural significance</span
+                    >
+                  </div>
+                </div>
+                <h4
+                  class="font-['Space_Grotesk'] text-xl font-semibold text-gray-900 mb-4"
+                >
+                  Prerequisites
+                </h4>
+                <ul class="text-gray-600 space-y-2 mb-8">
+                  <li>
+                    • Basic understanding of Indian classical music concepts
+                  </li>
+                  <li>
+                    • Ability to identify and sing basic swaras (Sa, Re, Ga, Ma,
+                    Pa, Dha, Ni)
+                  </li>
+                  <li>
+                    • Completion of voice culture fundamentals or equivalent
+                    experience
+                  </li>
+                  <li>
+                    • Dedication to regular practice (minimum 1 hour daily
+                    recommended)
+                  </li>
+                </ul>
+                <h4
+                  class="font-['Space_Grotesk'] text-xl font-semibold text-gray-900 mb-4"
+                >
+                  Target Audience
+                </h4>
+                <p class="text-gray-600">
+                  This course is perfect for intermediate to advanced students
+                  who have completed basic voice training and want to specialize
+                  in Carnatic classical music. It's also suitable for musicians
+                  from other traditions looking to expand their repertoire.
+                </p>
+              </div>
+
+              <div id="curriculum-content" class="tab-content hidden">
+                <h3
+                  class="font-['Space_Grotesk'] text-2xl font-bold text-gray-900 mb-6"
+                >
+                  Course Curriculum
+                </h3>
+                <div class="space-y-4">
+                  <div class="module-item border border-gray-200 !rounded-lg">
+                    <div
+                      class="module-header p-4 cursor-pointer flex items-center justify-between hover:bg-gray-50 transition-colors duration-200"
+                    >
+                      <div class="flex items-center space-x-4">
+                        <div
+                          class="w-8 h-8 bg-primary/10 !rounded-full flex items-center justify-center"
+                        >
+                          <span class="text-primary font-semibold text-sm"
+                            >1</span
+                          >
+                        </div>
+                        <div>
+                          <h4 class="font-semibold text-gray-900">
+                            Foundation & Swaras
+                          </h4>
+                          <p class="text-sm text-gray-600">
+                            8 lessons • 2h 30m • Preview available
+                          </p>
+                        </div>
+                      </div>
+                      <div class="w-6 h-6 flex items-center justify-center">
+                        <i
+                          class="ri-arrow-down-s-line text-gray-400 module-arrow"
+                        ></i>
+                      </div>
+                    </div>
+                    <div class="module-content hidden p-4 pt-0">
+                      <div class="space-y-3 ml-12">
+                        <div class="flex items-center justify-between py-2">
+                          <span class="text-gray-700"
+                            >Introduction to Carnatic Music History</span
+                          >
+                          <div class="flex items-center space-x-2">
+                            <span class="text-xs text-gray-500">15 min</span>
+                            <button
+                              class="text-primary text-xs hover:underline"
+                            >
+                              Preview
+                            </button>
+                          </div>
+                        </div>
+                        <div class="flex items-center justify-between py-2">
+                          <span class="text-gray-700"
+                            >Swara Sthanas and Microtones</span
+                          >
+                          <span class="text-xs text-gray-500">22 min</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2">
+                          <span class="text-gray-700"
+                            >Aroha and Avaroha Patterns</span
+                          >
+                          <span class="text-xs text-gray-500">18 min</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="module-item border border-gray-200 !rounded-lg">
+                    <div
+                      class="module-header p-4 cursor-pointer flex items-center justify-between hover:bg-gray-50 transition-colors duration-200"
+                    >
+                      <div class="flex items-center space-x-4">
+                        <div
+                          class="w-8 h-8 bg-primary/10 !rounded-full flex items-center justify-center"
+                        >
+                          <span class="text-primary font-semibold text-sm"
+                            >2</span
+                          >
+                        </div>
+                        <div>
+                          <h4 class="font-semibold text-gray-900">
+                            Raga Theory & Practice
+                          </h4>
+                          <p class="text-sm text-gray-600">
+                            12 lessons • 4h 15m
+                          </p>
+                        </div>
+                      </div>
+                      <div class="w-6 h-6 flex items-center justify-center">
+                        <i
+                          class="ri-arrow-down-s-line text-gray-400 module-arrow"
+                        ></i>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="module-item border border-gray-200 !rounded-lg">
+                    <div
+                      class="module-header p-4 cursor-pointer flex items-center justify-between hover:bg-gray-50 transition-colors duration-200"
+                    >
+                      <div class="flex items-center space-x-4">
+                        <div
+                          class="w-8 h-8 bg-primary/10 !rounded-full flex items-center justify-center"
+                        >
+                          <span class="text-primary font-semibold text-sm"
+                            >3</span
+                          >
+                        </div>
+                        <div>
+                          <h4 class="font-semibold text-gray-900">
+                            Traditional Compositions
+                          </h4>
+                          <p class="text-sm text-gray-600">
+                            15 lessons • 5h 45m
+                          </p>
+                        </div>
+                      </div>
+                      <div class="w-6 h-6 flex items-center justify-center">
+                        <i
+                          class="ri-arrow-down-s-line text-gray-400 module-arrow"
+                        ></i>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="module-item border border-gray-200 !rounded-lg">
+                    <div
+                      class="module-header p-4 cursor-pointer flex items-center justify-between hover:bg-gray-50 transition-colors duration-200"
+                    >
+                      <div class="flex items-center space-x-4">
+                        <div
+                          class="w-8 h-8 bg-primary/10 !rounded-full flex items-center justify-center"
+                        >
+                          <span class="text-primary font-semibold text-sm"
+                            >4</span
+                          >
+                        </div>
+                        <div>
+                          <h4 class="font-semibold text-gray-900">
+                            Advanced Techniques
+                          </h4>
+                          <p class="text-sm text-gray-600">
+                            10 lessons • 3h 20m
+                          </p>
+                        </div>
+                      </div>
+                      <div class="w-6 h-6 flex items-center justify-center">
+                        <i
+                          class="ri-arrow-down-s-line text-gray-400 module-arrow"
+                        ></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-8 p-6 bg-primary/5 !rounded-lg">
+                  <h4 class="font-semibold text-gray-900 mb-3">
+                    Sample Lesson Preview
+                  </h4>
+                  <div class="bg-white p-4 !rounded-lg">
+                    <div class="flex items-center space-x-4">
+                      <div
+                        class="w-16 h-16 bg-primary/10 !rounded-lg flex items-center justify-center"
+                      >
+                        <i
+                          class="ri-play-circle-line text-2xl text-primary"
+                        ></i>
+                      </div>
+                      <div>
+                        <h5 class="font-medium text-gray-900">
+                          Introduction to Raga Maayamaalawagowla
+                        </h5>
+                        <p class="text-sm text-gray-600">
+                          Learn the fundamental structure and emotional essence
+                          of this popular evening raga
+                        </p>
+                        <p class="text-xs text-gray-500 mt-1">
+                          Duration: 18 minutes
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="instructor-content" class="tab-content hidden">
+                <h3
+                  class="font-['Space_Grotesk'] text-2xl font-bold text-gray-900 mb-6"
+                >
+                  Meet Your Instructor
+                </h3>
+                <div class="flex items-start space-x-6 mb-8">
+                  <div
+                    class="w-32 h-32 bg-gray-200 !rounded-xl overflow-hidden flex-shrink-0"
+                  >
+                    <img
+                      src="https://readdy.ai/api/search-image?query=Professional%20portrait%20of%20an%20experienced%20Indian%20classical%20music%20teacher%2C%20middle-aged%20woman%20with%20traditional%20attire%2C%20warm%20and%20wise%20expression%2C%20cultural%20background%20with%20musical%20instruments%2C%20professional%20headshot%20style&width=300&height=300&seq=instructor001&orientation=squarish"
+                      alt="Dr. Priya Krishnamurthy"
+                      class="w-full h-full object-cover object-top"
+                    />
+                  </div>
+                  <div>
+                    <h4
+                      class="font-['Space_Grotesk'] text-xl font-bold text-gray-900 mb-2"
+                    >
+                      Dr. Priya Krishnamurthy
+                    </h4>
+                    <p class="text-primary font-medium mb-3">
+                      Senior Carnatic Vocalist & Music Scholar
+                    </p>
+                    <div class="flex items-center space-x-4 mb-4">
+                      <div class="flex items-center space-x-1">
+                        <div class="flex space-x-1">
+                          <i class="ri-star-fill text-yellow-400"></i>
+                          <i class="ri-star-fill text-yellow-400"></i>
+                          <i class="ri-star-fill text-yellow-400"></i>
+                          <i class="ri-star-fill text-yellow-400"></i>
+                          <i class="ri-star-fill text-yellow-400"></i>
+                        </div>
+                        <span class="text-sm text-gray-600"
+                          >4.9 instructor rating</span
+                        >
+                      </div>
+                      <span class="text-sm text-gray-600"
+                        >• 2,847 students taught</span
+                      >
+                    </div>
+                    <div
+                      class="grid grid-cols-2 gap-4 text-sm text-gray-600 mb-4"
+                    >
+                      <div>
+                        <span class="font-medium">Experience:</span> 25+ years
+                      </div>
+                      <div>
+                        <span class="font-medium">Specialization:</span>
+                        Carnatic Classical
+                      </div>
+                      <div>
+                        <span class="font-medium">Education:</span> PhD in Music
+                      </div>
+                      <div>
+                        <span class="font-medium">Awards:</span> Sangeet Natak
+                        Akademi
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="space-y-4">
+                  <div>
+                    <h5 class="font-semibold text-gray-900 mb-2">
+                      About Dr. Krishnamurthy
+                    </h5>
+                    <p class="text-gray-600 leading-relaxed">
+                      Dr. Priya Krishnamurthy is a renowned Carnatic vocalist
+                      with over 25 years of performing and teaching experience.
+                      She holds a PhD in Music from the University of Madras and
+                      has been honored with the prestigious Sangeet Natak
+                      Akademi Award. Her teaching methodology combines
+                      traditional guru-shishya parampara with modern pedagogical
+                      techniques.
+                    </p>
+                  </div>
+                  <div>
+                    <h5 class="font-semibold text-gray-900 mb-2">
+                      Expertise Areas
+                    </h5>
+                    <div class="flex flex-wrap gap-2">
+                      <span
+                        class="px-3 py-1 bg-primary/10 text-primary !rounded-full text-sm"
+                        >Raga Analysis</span
+                      >
+                      <span
+                        class="px-3 py-1 bg-primary/10 text-primary !rounded-full text-sm"
+                        >Kriti Composition</span
+                      >
+                      <span
+                        class="px-3 py-1 bg-primary/10 text-primary !rounded-full text-sm"
+                        >Manodharma Sangita</span
+                      >
+                      <span
+                        class="px-3 py-1 bg-primary/10 text-primary !rounded-full text-sm"
+                        >Voice Culture</span
+                      >
+                      <span
+                        class="px-3 py-1 bg-primary/10 text-primary !rounded-full text-sm"
+                        >Performance Training</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="reviews-content" class="tab-content hidden">
+                <h3
+                  class="font-['Space_Grotesk'] text-2xl font-bold text-gray-900 mb-6"
+                >
+                  Student Reviews
+                </h3>
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                  <div class="text-center">
+                    <div class="text-4xl font-bold text-primary mb-2">4.9</div>
+                    <div class="flex justify-center space-x-1 mb-2">
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                      <i class="ri-star-fill text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600">Based on 247 reviews</p>
+                  </div>
+                  <div class="space-y-2">
+                    <div class="flex items-center space-x-3">
+                      <span class="text-sm text-gray-600 w-8">5★</span>
+                      <div class="flex-1 bg-gray-200 !rounded-full h-2">
+                        <div
+                          class="bg-yellow-400 h-2 !rounded-full"
+                          style="width: 85%"
+                        ></div>
+                      </div>
+                      <span class="text-sm text-gray-600 w-8">85%</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                      <span class="text-sm text-gray-600 w-8">4★</span>
+                      <div class="flex-1 bg-gray-200 !rounded-full h-2">
+                        <div
+                          class="bg-yellow-400 h-2 !rounded-full"
+                          style="width: 12%"
+                        ></div>
+                      </div>
+                      <span class="text-sm text-gray-600 w-8">12%</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                      <span class="text-sm text-gray-600 w-8">3★</span>
+                      <div class="flex-1 bg-gray-200 !rounded-full h-2">
+                        <div
+                          class="bg-yellow-400 h-2 !rounded-full"
+                          style="width: 2%"
+                        ></div>
+                      </div>
+                      <span class="text-sm text-gray-600 w-8">2%</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="space-y-6">
+                  <div class="border border-gray-200 p-6 !rounded-lg">
+                    <div class="flex items-start space-x-4 mb-4">
+                      <div
+                        class="w-12 h-12 bg-gray-200 !rounded-full overflow-hidden"
+                      >
+                        <img
+                          src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20young%20Indian%20woman%20student%2C%20smiling%20expression%2C%20modern%20casual%20attire%2C%20clean%20background%2C%20portrait%20photography%20style&width=100&height=100&seq=student001&orientation=squarish"
+                          alt="Ananya Sharma"
+                          class="w-full h-full object-cover object-top"
+                        />
+                      </div>
+                      <div>
+                        <h5 class="font-semibold text-gray-900">
+                          Ananya Sharma
+                        </h5>
+                        <div class="flex items-center space-x-2 mb-2">
+                          <div class="flex space-x-1">
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                          </div>
+                          <span class="text-xs text-gray-500">2 weeks ago</span>
+                        </div>
+                      </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                      "Dr. Krishnamurthy's teaching method is exceptional. The
+                      way she breaks down complex ragas into understandable
+                      components is remarkable. I've been learning Carnatic
+                      music for 3 years, but this course has elevated my
+                      understanding to a completely new level. The historical
+                      context provided for each composition adds so much depth
+                      to the learning experience."
+                    </p>
+                  </div>
+
+                  <div class="border border-gray-200 p-6 !rounded-lg">
+                    <div class="flex items-start space-x-4 mb-4">
+                      <div
+                        class="w-12 h-12 bg-gray-200 !rounded-full overflow-hidden"
+                      >
+                        <img
+                          src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20middle-aged%20Indian%20man%2C%20friendly%20expression%2C%20business%20casual%20attire%2C%20clean%20background%2C%20portrait%20photography%20style&width=100&height=100&seq=student002&orientation=squarish"
+                          alt="Rajesh Menon"
+                          class="w-full h-full object-cover object-top"
+                        />
+                      </div>
+                      <div>
+                        <h5 class="font-semibold text-gray-900">
+                          Rajesh Menon
+                        </h5>
+                        <div class="flex items-center space-x-2 mb-2">
+                          <div class="flex space-x-1">
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                          </div>
+                          <span class="text-xs text-gray-500">1 month ago</span>
+                        </div>
+                      </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                      "As someone who learned Western classical music first, I
+                      was intimidated by Carnatic music. This course made the
+                      transition smooth and enjoyable. The structured approach
+                      and practical exercises helped me grasp the nuances of
+                      Indian classical music. Highly recommended for anyone
+                      serious about learning Carnatic music."
+                    </p>
+                  </div>
+
+                  <div class="border border-gray-200 p-6 !rounded-lg">
+                    <div class="flex items-start space-x-4 mb-4">
+                      <div
+                        class="w-12 h-12 bg-gray-200 !rounded-full overflow-hidden"
+                      >
+                        <img
+                          src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20young%20Indian%20woman%20with%20traditional%20jewelry%2C%20warm%20smile%2C%20cultural%20attire%2C%20clean%20background%2C%20portrait%20photography%20style&width=100&height=100&seq=student003&orientation=squarish"
+                          alt="Meera Iyer"
+                          class="w-full h-full object-cover object-top"
+                        />
+                      </div>
+                      <div>
+                        <h5 class="font-semibold text-gray-900">Meera Iyer</h5>
+                        <div class="flex items-center space-x-2 mb-2">
+                          <div class="flex space-x-1">
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                            <i class="ri-star-line text-yellow-400 text-sm"></i>
+                          </div>
+                          <span class="text-xs text-gray-500">3 weeks ago</span>
+                        </div>
+                      </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                      "The course content is comprehensive and well-organized. I
+                      particularly appreciate the focus on improvisation
+                      techniques. The only minor suggestion would be to include
+                      more practice exercises, but overall, it's an excellent
+                      course that has significantly improved my Carnatic singing
+                      abilities."
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-1">
+            <div class="card-texture p-8 !rounded-xl shadow-lg sticky top-24">
+              <div class="text-center mb-6">
+                <div class="text-3xl font-bold text-gray-900 mb-2">₹12,999</div>
+                <div class="text-sm text-gray-500 line-through mb-1">
+                  ₹18,999
+                </div>
+                <div class="text-sm text-secondary font-medium">
+                  31% off - Limited time offer
+                </div>
+              </div>
+
+              <div class="space-y-4 mb-8">
+                <div class="flex items-center space-x-3">
+                  <div class="w-5 h-5 flex items-center justify-center">
+                    <i class="ri-time-line text-primary"></i>
+                  </div>
+                  <span class="text-gray-700">16 weeks duration</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                  <div class="w-5 h-5 flex items-center justify-center">
+                    <i class="ri-bar-chart-line text-primary"></i>
+                  </div>
+                  <span class="text-gray-700">Intermediate to Advanced</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                  <div class="w-5 h-5 flex items-center justify-center">
+                    <i class="ri-global-line text-primary"></i>
+                  </div>
+                  <span class="text-gray-700">English & Kannada</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                  <div class="w-5 h-5 flex items-center justify-center">
+                    <i class="ri-award-line text-primary"></i>
+                  </div>
+                  <span class="text-gray-700">Certificate of completion</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                  <div class="w-5 h-5 flex items-center justify-center">
+                    <i class="ri-refresh-line text-primary"></i>
+                  </div>
+                  <span class="text-gray-700">Lifetime access</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                  <div class="w-5 h-5 flex items-center justify-center">
+                    <i class="ri-shield-check-line text-primary"></i>
+                  </div>
+                  <span class="text-gray-700">30-day money-back guarantee</span>
+                </div>
+              </div>
+
+              <button
+                class="w-full px-6 py-4 bg-primary text-white !rounded-button hover:bg-primary/90 transition-all duration-200 font-semibold text-lg mb-4 whitespace-nowrap"
+              >
+                Enroll Now
+              </button>
+              <button
+                class="w-full px-6 py-3 border border-gray-300 text-gray-700 !rounded-button hover:bg-gray-50 transition-all duration-200 mb-6 whitespace-nowrap"
+              >
+                Add to Wishlist
+              </button>
+
+              <div class="text-center text-sm text-gray-600 mb-6">
+                <p>Secure payment • Cancel anytime</p>
+              </div>
+
+              <div class="border-t pt-6">
+                <h4 class="font-semibold text-gray-900 mb-4">
+                  Payment Options
+                </h4>
+                <div class="grid grid-cols-3 gap-3">
+                  <div
+                    class="flex items-center justify-center p-3 border border-gray-200 !rounded-lg"
+                  >
+                    <div class="w-6 h-6 flex items-center justify-center">
+                      <i class="ri-bank-card-line text-gray-600"></i>
+                    </div>
+                  </div>
+                  <div
+                    class="flex items-center justify-center p-3 border border-gray-200 !rounded-lg"
+                  >
+                    <div class="w-6 h-6 flex items-center justify-center">
+                      <i class="ri-paypal-line text-gray-600"></i>
+                    </div>
+                  </div>
+                  <div
+                    class="flex items-center justify-center p-3 border border-gray-200 !rounded-lg"
+                  >
+                    <div class="w-6 h-6 flex items-center justify-center">
+                      <i class="ri-smartphone-line text-gray-600"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <h3
+          class="font-['Space_Grotesk'] text-3xl font-bold text-gray-900 text-center mb-12"
+        >
+          Frequently Asked Questions
+        </h3>
+        <div class="max-w-3xl mx-auto space-y-4">
+          <div class="faq-item bg-white p-6 !rounded-lg shadow-sm">
+            <div
+              class="faq-header cursor-pointer flex items-center justify-between"
+            >
+              <h4 class="font-semibold text-gray-900">
+                Do I need any prior musical experience?
+              </h4>
+              <div class="w-6 h-6 flex items-center justify-center">
+                <i class="ri-arrow-down-s-line text-gray-400 faq-arrow"></i>
+              </div>
+            </div>
+            <div class="faq-content hidden mt-4 text-gray-600">
+              <p>
+                Yes, this course requires basic knowledge of Indian classical
+                music concepts and the ability to identify and sing basic
+                swaras. We recommend completing our Voice Culture Fundamentals
+                course or having equivalent experience before enrolling.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white p-6 !rounded-lg shadow-sm">
+            <div
+              class="faq-header cursor-pointer flex items-center justify-between"
+            >
+              <h4 class="font-semibold text-gray-900">
+                What instruments do I need for this course?
+              </h4>
+              <div class="w-6 h-6 flex items-center justify-center">
+                <i class="ri-arrow-down-s-line text-gray-400 faq-arrow"></i>
+              </div>
+            </div>
+            <div class="faq-content hidden mt-4 text-gray-600">
+              <p>
+                The primary focus is on vocal training, so no instruments are
+                strictly required. However, having access to a tanpura (physical
+                or app-based) for drone support and a harmonium for pitch
+                reference would be beneficial.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white p-6 !rounded-lg shadow-sm">
+            <div
+              class="faq-header cursor-pointer flex items-center justify-between"
+            >
+              <h4 class="font-semibold text-gray-900">
+                How much time should I dedicate to practice?
+              </h4>
+              <div class="w-6 h-6 flex items-center justify-center">
+                <i class="ri-arrow-down-s-line text-gray-400 faq-arrow"></i>
+              </div>
+            </div>
+            <div class="faq-content hidden mt-4 text-gray-600">
+              <p>
+                We recommend at least 1 hour of daily practice to get the most
+                out of this course. Consistent practice is key to mastering
+                Carnatic classical music techniques and developing muscle memory
+                for complex ragas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <h3
+          class="font-['Space_Grotesk'] text-3xl font-bold text-gray-900 text-center mb-12"
+        >
+          Related Courses
+        </h3>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="card-texture p-6 !rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+          >
+            <div class="w-full h-40 mb-4 !rounded-lg overflow-hidden">
+              <img
+                src="https://readdy.ai/api/search-image?query=Hindustani%20classical%20music%20atmosphere%20with%20tabla%2C%20sitar%2C%20and%20traditional%20North%20Indian%20musical%20elements%2C%20raga%20structure%20visualization%2C%20performance%20stage%20setting%2C%20sophisticated%20artistic%20composition&width=300&height=200&seq=hindustani002&orientation=landscape"
+                alt="Hindustani Classical"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <h4
+              class="font-['Space_Grotesk'] text-lg font-semibold text-gray-900 mb-2"
+            >
+              Hindustani Classical
+            </h4>
+            <p class="text-gray-600 text-sm mb-3">
+              Master North Indian classical music traditions with comprehensive
+              raga training.
+            </p>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-primary font-semibold">₹11,999</span>
+              <div class="flex items-center space-x-1">
+                <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                <span class="text-sm text-gray-600">4.8</span>
+              </div>
+            </div>
+            <button
+              class="w-full px-4 py-2 border border-primary text-primary !rounded-button hover:bg-primary hover:text-white transition-all duration-200 text-sm whitespace-nowrap"
+            >
+              View Course
+            </button>
+          </div>
+
+          <div
+            class="card-texture p-6 !rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+          >
+            <div class="w-full h-40 mb-4 !rounded-lg overflow-hidden">
+              <img
+                src="https://readdy.ai/api/search-image?query=Carnatic%20voice%20culture%20training%20scene%20with%20breathing%20exercises%2C%20vocal%20techniques%2C%20traditional%20South%20Indian%20music%20practice%20room%2C%20serene%20and%20focused%20atmosphere&width=300&height=200&seq=voiceculture001&orientation=landscape"
+                alt="Carnatic Voice Culture"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <h4
+              class="font-['Space_Grotesk'] text-lg font-semibold text-gray-900 mb-2"
+            >
+              Carnatic Voice Culture
+            </h4>
+            <p class="text-gray-600 text-sm mb-3">
+              Develop proper vocal techniques and breathing methods for Carnatic
+              music.
+            </p>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-primary font-semibold">₹8,999</span>
+              <div class="flex items-center space-x-1">
+                <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                <span class="text-sm text-gray-600">4.9</span>
+              </div>
+            </div>
+            <button
+              class="w-full px-4 py-2 border border-primary text-primary !rounded-button hover:bg-primary hover:text-white transition-all duration-200 text-sm whitespace-nowrap"
+            >
+              View Course
+            </button>
+          </div>
+
+          <div
+            class="card-texture p-6 !rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+          >
+            <div class="w-full h-40 mb-4 !rounded-lg overflow-hidden">
+              <img
+                src="https://readdy.ai/api/search-image?query=Carnatic%20light%20music%20scene%20with%20modern%20Indian%20instruments%2C%20contemporary%20musical%20arrangement%2C%20fusion%20of%20classical%20and%20light%20melody%2C%20vibrant%20yet%20sophisticated%20composition&width=300&height=200&seq=carnaticlight002&orientation=landscape"
+                alt="Carnatic Light Music"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <h4
+              class="font-['Space_Grotesk'] text-lg font-semibold text-gray-900 mb-2"
+            >
+              Carnatic Light Music
+            </h4>
+            <p class="text-gray-600 text-sm mb-3">
+              Explore contemporary melodies rooted in classical Carnatic
+              traditions.
+            </p>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-primary font-semibold">₹9,999</span>
+              <div class="flex items-center space-x-1">
+                <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                <span class="text-sm text-gray-600">4.7</span>
+              </div>
+            </div>
+            <button
+              class="w-full px-4 py-2 border border-primary text-primary !rounded-button hover:bg-primary hover:text-white transition-all duration-200 text-sm whitespace-nowrap"
+            >
+              View Course
+            </button>
+          </div>
+
+          <div
+            class="card-texture p-6 !rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+          >
+            <div class="w-full h-40 mb-4 !rounded-lg overflow-hidden">
+              <img
+                src="https://readdy.ai/api/search-image?query=Music%20ear%20training%20visualization%20with%20sound%20waves%2C%20frequency%20patterns%2C%20musical%20note%20recognition%2C%20interactive%20learning%20environment%2C%20modern%20educational%20setting&width=300&height=200&seq=eartraining001&orientation=landscape"
+                alt="Ear Training"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <h4
+              class="font-['Space_Grotesk'] text-lg font-semibold text-gray-900 mb-2"
+            >
+              Advanced Ear Training
+            </h4>
+            <p class="text-gray-600 text-sm mb-3">
+              Enhance your musical perception and note recognition abilities.
+            </p>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-primary font-semibold">₹6,999</span>
+              <div class="flex items-center space-x-1">
+                <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                <span class="text-sm text-gray-600">4.8</span>
+              </div>
+            </div>
+            <button
+              class="w-full px-4 py-2 border border-primary text-primary !rounded-button hover:bg-primary hover:text-white transition-all duration-200 text-sm whitespace-nowrap"
+            >
+              View Course
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-16">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-4 gap-12 mb-12">
+          <div>
+            <div class="font-['Pacifico'] text-2xl text-white mb-4">
+              Raaga Maala
+            </div>
+            <p class="text-gray-300 mb-6">
+              Professional vocal music training platform connecting students
+              with expert instructors worldwide.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-primary transition-colors duration-200"
+              >
+                <i class="ri-youtube-line"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-primary transition-colors duration-200"
+              >
+                <i class="ri-instagram-line"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-white/10 !rounded-full flex items-center justify-center hover:bg-primary transition-colors duration-200"
+              >
+                <i class="ri-facebook-line"></i>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-['Space_Grotesk'] text-lg font-semibold mb-6">
+              Courses
+            </h4>
+            <ul class="space-y-3 text-gray-300">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-colors duration-200"
+                  >Classical Music</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-colors duration-200"
+                  >Light Music</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-colors duration-200"
+                  >Voice Culture</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-colors duration-200"
+                  >Ear Training</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-['Space_Grotesk'] text-lg font-semibold mb-6">
+              Support
+            </h4>
+            <ul class="space-y-3 text-gray-300">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-colors duration-200"
+                  >Help Center</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-colors duration-200"
+                  >Contact Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-colors duration-200"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition-colors duration-200"
+                  >Terms of Service</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-['Space_Grotesk'] text-lg font-semibold mb-6">
+              Contact
+            </h4>
+            <div class="space-y-3 text-gray-300">
+              <p class="flex items-center space-x-3">
+                <i class="ri-mail-line"></i>
+                <span>info@raagamaala.com</span>
+              </p>
+              <p class="flex items-center space-x-3">
+                <i class="ri-phone-line"></i>
+                <span>+91 98765 43210</span>
+              </p>
+              <p class="flex items-center space-x-3">
+                <i class="ri-map-pin-line"></i>
+                <span>Mumbai, India</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+          <p>&copy; 2025 Raaga Maala. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script id="tab-functionality">
+      document.addEventListener("DOMContentLoaded", function () {
+        const tabButtons = document.querySelectorAll(".tab-button");
+        const tabContents = document.querySelectorAll(".tab-content");
+
+        tabButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            const targetTab = this.getAttribute("data-tab");
+
+            tabButtons.forEach((btn) => {
+              btn.classList.remove("tab-active");
+              btn.classList.add("tab-inactive");
+            });
+
+            this.classList.remove("tab-inactive");
+            this.classList.add("tab-active");
+
+            tabContents.forEach((content) => {
+              content.classList.add("hidden");
+            });
+
+            const targetContent = document.getElementById(targetTab + "-content");
+            if (targetContent) {
+              targetContent.classList.remove("hidden");
+            }
+          });
+        });
+      });
+    </script>
+
+    <script id="module-expansion">
+      document.addEventListener("DOMContentLoaded", function () {
+        const moduleHeaders = document.querySelectorAll(".module-header");
+
+        moduleHeaders.forEach((header) => {
+          header.addEventListener("click", function () {
+            const moduleItem = this.parentElement;
+            const moduleContent = moduleItem.querySelector(".module-content");
+            const arrow = this.querySelector(".module-arrow");
+
+            if (moduleContent.classList.contains("hidden")) {
+              moduleContent.classList.remove("hidden");
+              moduleItem.classList.add("module-expanded");
+              arrow.style.transform = "rotate(180deg)";
+            } else {
+              moduleContent.classList.add("hidden");
+              moduleItem.classList.remove("module-expanded");
+              arrow.style.transform = "rotate(0deg)";
+            }
+          });
+        });
+      });
+    </script>
+
+    <script id="faq-functionality">
+      document.addEventListener("DOMContentLoaded", function () {
+        const faqHeaders = document.querySelectorAll(".faq-header");
+
+        faqHeaders.forEach((header) => {
+          header.addEventListener("click", function () {
+            const faqItem = this.parentElement;
+            const faqContent = faqItem.querySelector(".faq-content");
+            const arrow = this.querySelector(".faq-arrow");
+
+            if (faqContent.classList.contains("hidden")) {
+              faqContent.classList.remove("hidden");
+              arrow.style.transform = "rotate(180deg)";
+            } else {
+              faqContent.classList.add("hidden");
+              arrow.style.transform = "rotate(0deg)";
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
